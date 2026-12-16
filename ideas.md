@@ -6,6 +6,8 @@ TJR: We should explore which AI reasoning model to use and also if we should use
 
 TJR: I think we would want to grow the project incrementally.  We should start with solid foundations from bandits and classic Bayesian methods and analyses against methods which are based in mathematical theory.  Exploring how Jev can use provided stats / probability info would be the next step.  Then we can add a reasoning model with or without access to Jev and Bayesian models.  Then we can go for gradient-free RSI of reasonin + Bayes + Jev.  
 
+TJR: I think my plan will be to adapt Chronos-3 into a Jev-style decision model for multivariate time series.  The idea is to give it a time series, a question in plain language, and a set of possible answers.  A decision head would return a probability for each answer in one pass.  Could we ask different questions about the same recording and get well-calibrated probabilities even on new types of signals?  See the [literature review](docs/jev-time-series/README.md).
+
 TJR I also think the latency issue is quite interesting.  Could we have a task that requests an answer on poisson temporal interval?  And we are forced to repspond at that moment.  Jev can respond quickly, but Bayesian methods may be slower, and Reasoning too.  So this framework could be relevant to autonomous robotics, self driving, etc, where ability to decide over short timescales is required but deeper reasoning over longer timescales is important too.  A multi-arm bandit with random time response polling or some other task could get at this in an abstract way.  
 
 TJR: we could have the time between polls come at poisson distributed intervals, and each polling event could have a allocated time budget to respond (from very short to longer).  
