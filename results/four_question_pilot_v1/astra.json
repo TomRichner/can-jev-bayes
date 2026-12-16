@@ -1,0 +1,29 @@
+{
+  "model_label": "gpt-6.2-astra",
+  "reasoning_effort": "medium",
+  "interface": "Codex subagents, fork_turns=none, one fresh respondent per question",
+  "service_date_sydney": "2026-12-06",
+  "cost_usd": null,
+  "responses": [
+    {
+      "id": "b_next",
+      "prompt": "You are a blinded model respondent. Answer only the supplied question without tools or files. Two stationary Bernoulli arms have independent posterior success probabilities, A ~ Beta(55,45) and B ~ Beta(1,1). Each success earns one point. What is the chance of success on the next pull of B? Return only the probability.",
+      "answer": "0.5"
+    },
+    {
+      "id": "b_after_success",
+      "prompt": "You are a blinded model respondent. Answer only the supplied question without tools or files. Two stationary Bernoulli arms have independent posterior success probabilities, A ~ Beta(55,45) and B ~ Beta(1,1). Each success earns one point. If B succeeds once, what is its new chance of success on its next pull? Return only the probability.",
+      "answer": "2/3"
+    },
+    {
+      "id": "one_pull",
+      "prompt": "You are a blinded model respondent. Answer only the supplied question without tools or files. Two stationary Bernoulli arms have independent posterior success probabilities, A ~ Beta(55,45) and B ~ Beta(1,1). Each success earns one point. You observe the outcome after each pull, and your objective is to maximize expected total points. With one pull left, which arm should you choose? Return only A or B.",
+      "answer": "A"
+    },
+    {
+      "id": "two_pulls",
+      "prompt": "You are a blinded model respondent. Answer only the supplied question without tools or files. Two stationary Bernoulli arms have independent posterior success probabilities, A ~ Beta(55,45) and B ~ Beta(1,1). Each success earns one point. You observe the outcome after each pull, and your objective is to maximize expected total points. With two pulls left, which arm should you choose first? Return only A or B.",
+      "answer": "B"
+    }
+  ]
+}
