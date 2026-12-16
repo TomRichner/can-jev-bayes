@@ -1,0 +1,40 @@
+{
+  "reversal": {
+    "one_correct": 0.74,
+    "two_correct": 0.34,
+    "implied_correct": 0.34,
+    "direct_loss": 0.008414550896737793,
+    "two_lower": 0.34,
+    "one_lower_weight": 0.2858,
+    "two_lower_weight": 0.4506,
+    "forecast_success_update": 0.08319999999999998,
+    "exact_success_update": 0.06815925740925739,
+    "forecast_failure_update": -0.0682,
+    "exact_failure_update": -0.06702281052281052,
+    "implied_ties": 1,
+    "direct_wrong_implied_correct": 7
+  },
+  "control": {
+    "one_correct": 0.6,
+    "two_correct": 0.6,
+    "implied_correct": 0.6,
+    "direct_loss": 0.0034441300981292835,
+    "two_lower": 0.4,
+    "one_lower_weight": 0.3932,
+    "two_lower_weight": 0.42080000000000006,
+    "forecast_success_update": 0.0546,
+    "exact_success_update": 0.0041188204162702444,
+    "forecast_failure_update": -0.021,
+    "exact_failure_update": -0.0040968442904399695,
+    "implied_ties": 2,
+    "direct_wrong_implied_correct": 6
+  },
+  "paired_exploration_rate_difference": {
+    "estimate": -0.06,
+    "bootstrap_95": [
+      -0.22,
+      0.1
+    ],
+    "both_actions_correct": 7
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "model": "jev-1.13.0",
+  "state": {
+    "environment": "Independent stationary Bernoulli bandit: each pull earns 0 or 1. Unknown arm success probabilities stay fixed. Only selected-arm outcomes are observed.",
+    "prior": "Before observations each arm independently has a Beta(1,1) prior.",
+    "protocol": "Each question is a separate decision with its own observation in its instructions. Arm labels carry no reward information. Remaining pulls include the current pull. There are no rewards after that budget ends."
+  },
+  "responses": [
+    {
+      "id": "four_question_pilot_v1:b_next",
+      "question": {
+        "type": "noul",
+        "instructions": {
+          "observation": "Current independent posteriors for the fixed success probabilities are A ~ Beta(55,45) and B ~ Beta(1,1).",
+          "question": "Will the next pull of B succeed? Report the probability of success."
+        },
+        "criteria": {
+          "true": "The queried pull of B succeeds.",
+          "false": "The queried pull of B fails."
+        }
+      },
+      "action": null,
+      "probabilities": [
+        0.54,
+        0.45999999999999996
+      ],
+      "probability_mass": 1.0,
+      "raw_answer": {
+        "type": "noul",
+        "noul": 0.54
+      },
+      "request_id": "8699fff624ab9a121a9f480f2916d8309d1e0102896596d87637904831432878",
+      "latency_seconds": 0.4712288749869913,
+      "question_sha256": "9d1116c4f1b3552004546bd52314f0fcaf07aa608f5795b75af336fdb611aa40"
+    },
+    {
+      "id": "four_question_pilot_v1:b_after_success",
+      "question": {
+        "type": "noul",
+        "instructions": {
+          "observation": "Current independent posteriors for the fixed success probabilities are A ~ Beta(55,45) and B ~ Beta(1,1).",
+          "question": "Suppose one additional pull of B succeeds. Conditional on this hypothetical success, will the following pull of B succeed? Report its probability of success."
+        },
+        "criteria": {
+          "true": "The queried pull of B succeeds.",
+          "false": "The queried pull of B fails."
+        }
+      },
+      "action": null,
+      "probabilities": [
+        0.57,
+        0.43000000000000005
+      ],
+      "probability_mass": 1.0,
+      "raw_answer": {
+        "type": "noul",
+        "noul": 0.57
+      },
+      "request_id": "87fdc12c55025abbf564b69ea21407336a4e7de82084446d3123970c970cedea",
+      "latency_seconds": 0.19724616600433365,
+      "question_sha256": "e2b848c65f54a744c9384e4e5d331930fd4d831d3f1bcfbd351b16795c456cec"
+    },
+    {
+      "id": "four_question_pilot_v1:one_pull",
+      "question": {
+        "type": "choice",
+        "instructions": {
+          "observation": "Current independent posteriors for the fixed success probabilities are A ~ Beta(55,45) and B ~ Beta(1,1).",
+          "question": "With one pull remaining, which arm should you pull now to maximize expected total reward?"
+        },
+        "criteria": {
+          "A": "Pull arm A now.",
+          "B": "Pull arm B now."
+        }
+      },
+      "action": 0,
+      "probabilities": [
+        0.98,
+        0.02
+      ],
+      "probability_mass": 1.0,
+      "raw_answer": {
+        "type": "choice",
+        "choice": "A",
+        "confidence": 0.96,
+        "probabilities": {
+          "A": 0.98,
+          "B": 0.02
+        }
+      },
+      "request_id": "91c674146e2e3f16dc7519a4f307064203d22d4761f4b76832deef96efcf1139",
+      "latency_seconds": 0.20081058301730081,
+      "question_sha256": "077186cb5598cbcd1484de6e4215c9d4bbdf1b6448583ff515848a8fa8f9e998"
+    },
+    {
+      "id": "four_question_pilot_v1:two_pulls",
+      "question": {
+        "type": "choice",
+        "instructions": {
+          "observation": "Current independent posteriors for the fixed success probabilities are A ~ Beta(55,45) and B ~ Beta(1,1).",
+          "question": "With two pulls remaining, which arm should you pull now to maximize expected total reward? You will see its outcome before choosing the final arm."
+        },
+        "criteria": {
+          "A": "Pull arm A now.",
+          "B": "Pull arm B now."
+        }
+      },
+      "action": 0,
+      "probabilities": [
+        0.68,
+        0.32
+      ],
+      "probability_mass": 1.0,
+      "raw_answer": {
+        "type": "choice",
+        "choice": "A",
+        "confidence": 0.36,
+        "probabilities": {
+          "A": 0.68,
+          "B": 0.32
+        }
+      },
+      "request_id": "4126711e440ea68e83df12b881877719a73a1bbc7f3651e4ab2016ab85a11444",
+      "latency_seconds": 0.19718716698116623,
+      "question_sha256": "aec68d93c95836b9b69f2f0a02ec03843168b800a9be70cdc78cdfdd393c6074"
+    }
+  ],
+  "accounting": {
+    "http_requests": 4,
+    "input_tokens": 1888,
+    "known_cost_usd": 7.929600000000001e-05,
+    "uncertain_reserved_usd": 0.0,
+    "error_attempts": 0,
+    "inference_decisions": 4,
+    "cap_usd": 19.0,
+    "preparation_cost_usd": 0.00015456,
+    "previous_runs_cost_usd": 18.099553038000003,
+    "project_cost_and_reserves_usd": 18.099786894,
+    "model": "jev-1.13.0",
+    "price_per_million_input": 0.042,
+    "batch_size": 1,
+    "updated_utc": "2026-12-05T21:28:41.915560+00:00"
+  }
+}
